@@ -16,7 +16,7 @@ In order for you to get the most out of ⏣, you need at least two things:
 
 
 # Choose Your Own Adventure 
-I am a new user who is running a [[Windows](https://github.com/SecKC/SecKCoin/wiki/Windows_Client) / [Linux](https://github.com/SecKC/SecKCoin/wiki/Linux_Client)] and I need a SecKCoin Wallet!
+I am a new user who is running a [[Windows](https://github.com/SecKC/SecKCoin/wiki/Windows_Client) / [Linux](https://github.com/SecKC/SecKCoin/wiki/Linux_Client) / [OSX](https://github.com/SecKC/SecKCoin/wiki/OSX_Client)] machine and I need a SecKCoin Wallet!
 
 --- OR ---
 
