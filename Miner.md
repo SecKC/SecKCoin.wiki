@@ -32,10 +32,9 @@ Only because I have used both, and both have worked.  No other reason than that.
 
 Settings you MIGHT need:
 
-* Server 127.0.0.1 
+* Server 127.0.0.1:11337 (RPC port is 11337, unless you changed it in conf)
 * username = SECKC_rpc
 * pass = THAT YOU CHANGED RIGHT in your seckcoin.conf 
-* RPC port is 11337 (unless you changed it in conf)
 
 oh it looks like pooler has a windows port too: 
 (use poolers for now)
