@@ -10,5 +10,7 @@ Run the client once, and after it has started, **close it**.  This will create a
 
 Go back to the directory that you cloned the github in, making sure there is a file [seckcoin.conf.sample](https://github.com/SecKC/SecKCoin/blob/master/seckcoin.conf.sample) 
 
-* copy %appdata%/seckcoin/seckcoin.conf %appdata%/seckcoin/seckcoin.conf.orig
-* copy seckcoin.conf.sample %appdata%/seckcoin/seckcoin.conf
+* Backup your current seckcoin.conf (copy %appdata%/seckcoin/seckcoin.conf %appdata%/seckcoin/seckcoin.conf.orig)
+* Replace it with the seckcoin.conf from the github page (copy seckcoin.conf.sample %appdata%/seckcoin/seckcoin.conf)
+
+Open your client again... You should be operational.
