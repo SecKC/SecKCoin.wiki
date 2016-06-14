@@ -22,7 +22,3 @@ Go back to the directory that you cloned the github in, making sure there is a f
 
 * cp ~/.seckcoin/seckcoin.conf ~/.seckcoin/seckcoin.conf.orig
 * seckcoin.conf.sample ~/.seckcoin/seckcoin.conf
-
-#### Neo-Node Info ####
-* addnode=104.154.95.66:1337
-* addnode=107.178.223.6:1337
