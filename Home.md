@@ -6,7 +6,7 @@
 
 In order for you to get the most out of ⏣, you need at least two things:
 
-1. ⏣ Wallet [How to make a ⏣ Wallet]
+1. ⏣ Wallet [How to make a ⏣ Wallet](https://github.com/SecKC/SecKCoin/wiki/Wallet)
 
     A ⏣ wallet is a secure digital wallet used to store, send, and receive digital currency like SecKCoin (⏣). In order to use SecKCoin cryptocurrency you will need to use a cryptocurrency wallet. At this time, SecKCoin only works with our official wallet, which in most cases will need to be compiled before use. 
 
