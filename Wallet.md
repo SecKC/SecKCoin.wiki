@@ -4,6 +4,8 @@ Cryptocurrency itself is not actually “stored” in a wallet. Instead, a priva
 
 There are a number of different types of wallets you can use including online, offline, mobile, hardware, desktop, and paper. Each “type” refers to what type of medium the wallet is stored on and whether or not the data is stored online. Some wallets offer more than one method of accessing the wallet – for instance, Bitcoin Wallet is a desktop application and a mobile app.
 
+_Remember that with any wallet, if you lose your private key, then you lose your money. That is true for paper wallets, hardware wallets, or any other wallet type. The reason you lose your keys doesn’t matter; there is no way to reclaim your cryptocurrency without them._
+
 Here is a quick breakdown of the different types of cryptocurrency wallets:
 * Desktop Wallet: The most common type of wallet. Typically an app that connects directly to a coin’s client.
 * Mobile Wallet: A wallet that is run from a smartphone app.
