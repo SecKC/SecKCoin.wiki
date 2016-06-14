@@ -1,3 +1,12 @@
+So you want to MINE ⏣SKC?
+
+Before you get started, make sure you have a fully operational ⏣SKC [wallet](wallet). The miner will not work without it.
+
+First things first, you need to prepare your wallet for mining. Close the client and edit the seckcoin.conf file.
+* ~/.seckcoin.conf for [linux](linux)/[osx](osx) folks
+* %appdata%/SecKCoin/seckcoin.conf for [windows](windows) folks
+
+
 by default, only 127.0.0.1 can connect to RPC.  UNLESS YOU REALLY (REALLY) understand what you are doing, do not change that
 
 any litecoin miner will work
@@ -13,4 +22,3 @@ so the way it works is you will point it at 127.0.0.1 using the username & pass 
 oh it looks like pooler has a windows port too: https://bitcointalk.org/index.php?topic=55038.0
 (use poolers for now)
 
-%appdata%/SecKCoin/seckcoin.conf
