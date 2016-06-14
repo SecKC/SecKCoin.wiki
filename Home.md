@@ -4,7 +4,7 @@
 
 _--- OR ---_
 
-####I already have a functioning wallet, and I want to learn how to mine ⏣! [Click Here](miner)
+####I already have a wallet, I want to mine ⏣! [Click Here](miner)
 
 
 
