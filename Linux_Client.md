@@ -18,7 +18,7 @@ Run the client once, and after it has started, **close it**.  This will create a
 * ~/.seckcoin/seckcoin.conf
 * ~/.seckcoin/wallet.dat
 
-Go back to the directory that you cloned the github in, making sure there is a file [seckcoin.conf.sample)(https://github.com/SecKC/SecKCoin/blob/master/seckcoin.conf.sample) 
+Go back to the directory that you cloned the github in, making sure there is a file [seckcoin.conf.sample](https://github.com/SecKC/SecKCoin/blob/master/seckcoin.conf.sample) 
 
 * cp ~/.seckcoin/seckcoin.conf ~/.seckcoin/seckcoin.conf.orig
 * seckcoin.conf.sample ~/.seckcoin/seckcoin.conf
