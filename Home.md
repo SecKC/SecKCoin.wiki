@@ -1,4 +1,4 @@
-## ⏣SecKCoin (SKC) is a cryptocurrency developed by SecKC.
+# ⏣SecKCoin (SKC) is a cryptocurrency developed by SecKC.
 ========================
 #[Blockchain Explorer](https://seckcha.in/) 
 
@@ -6,7 +6,7 @@ In order for you to get the most out of ⏣, you need at least two things:
 1) ⏣ Wallet [Insert info on what a wallet is here]
 2) Mining software
 
-## Choose Your Own Adventure 
+# Choose Your Own Adventure 
 
 
 ## CONTRIBUTORS ##
