@@ -3,8 +3,8 @@ So you want to MINE ⏣SKC?
 Before you get started, make sure you have a fully operational ⏣SKC [wallet](wallet). The miner will not work without it.
 
 First things first, you need to prepare your wallet for mining. Close the client and edit the seckcoin.conf file.
-* ~/.seckcoin.conf for [Linux](Linux_Client)/[OSX](OSX_Client) folks
-* %appdata%/SecKCoin/seckcoin.conf for [Windows](Windows_Client) folks
+* For [Linux](Linux_Client)/[OSX](OSX_Client) clients it is located: ~/.seckcoin.conf
+* For [Windows](Windows_Client) clients it is located: %appdata%/SecKCoin/seckcoin.conf for 
 
 
 by default, only 127.0.0.1 can connect to RPC.  UNLESS YOU REALLY (REALLY) understand what you are doing, do not change that
