@@ -2,7 +2,7 @@
 # Choose Your Own Adventure 
 ###I am a new user who needs a SecKCoin Wallet! [Click Here](wallet)
 
---- OR ---
+_--- OR ---_
 
 ###I already have a functioning wallet, and I want to learn how to mine ⏣! [Click Here](miner)
 
