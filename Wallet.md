@@ -15,6 +15,6 @@ Here is a quick breakdown of the different types of cryptocurrency wallets:
 
 Now that you know everything about wallets, is your computer:
 
-*[Windows](https://github.com/SecKC/SecKCoin/wiki/Windows_Client) 
-*[Linux](https://github.com/SecKC/SecKCoin/wiki/Linux_Client) 
-*[OSX](https://github.com/SecKC/SecKCoin/wiki/OSX_Client)
+* [Windows](https://github.com/SecKC/SecKCoin/wiki/Windows_Client) 
+* [Linux](https://github.com/SecKC/SecKCoin/wiki/Linux_Client) 
+* [OSX](https://github.com/SecKC/SecKCoin/wiki/OSX_Client)
