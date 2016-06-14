@@ -8,7 +8,7 @@ I am a new user who needs a SecKCoin Wallet! [Click Here](wallet)
 
 I already have a functioning wallet, and I want to learn how to mine ⏣! [Click Here](miner)
 
-## TL:DR Section
+### TL:DR Section
 [Blockchain Explorer](https://seckcha.in/) - Explore the blockchain
 
 In order for you to get the most out of ⏣, you need at least two things:
@@ -17,7 +17,7 @@ In order for you to get the most out of ⏣, you need at least two things:
 
     A ⏣ wallet is a secure digital wallet used to store, send, and receive digital currency like SecKCoin (⏣). In order to use SecKCoin cryptocurrency you will need to use a cryptocurrency wallet. At this time, SecKCoin only works with our official wallet, which in most cases will need to be compiled before use. 
 
-    [[Windows](windows) / [Linux](linux) / [OSX](OSX)
+    [[Windows Client](windows) / [Linux Client](linux) / [OSX Client](OSX)]
 
 2. Mining software (Only needed if you intend to mine ⏣) [How to mine ⏣](https://github.com/SecKC/SecKCoin/wiki/Miner)
 
