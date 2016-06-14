@@ -12,3 +12,8 @@ Here is a quick breakdown of the different types of cryptocurrency wallets:
 * Online Wallet: An online wallet is literally a web-based wallet. You don’t download an app, but rather data is hosted on a real or virtual server.  Some online wallets are hybrid wallets allowing encryption of private data before being sent to the online server.
 * Hardware Wallet: Dedicated hardware that is specifically built to hold cryptocurrency and keep it secure. This includes USB devices. These devices can go online to make transactions and get data and then can be taken offline for transportation and security.
 * Paper Wallet: You can actually print out a QR code for both a public and private key. This allows you to both spend and receive digital currency using a paper wallet. With this option, you can completely avoid storing digital data about your currency by using a paper wallet.
+
+Now that you know everything about wallets, is your computer:
+*[Windows](https://github.com/SecKC/SecKCoin/wiki/Windows_Client) 
+*[Linux](https://github.com/SecKC/SecKCoin/wiki/Linux_Client) 
+*[OSX](https://github.com/SecKC/SecKCoin/wiki/OSX_Client)
