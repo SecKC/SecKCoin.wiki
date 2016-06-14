@@ -1,6 +1,6 @@
 You are lucky. [@0xktwo](https://twitter.com/0xktwo) already did all the hard work for you.  So your job is easy.
 
-Download the [Windows Client](https://github.com/SecKC/SecKCoin/blob/master/binaries/windows/SecKCoin_Miner_V2.exe)
+Download the [Windows Client](https://github.com/SecKC/SecKCoin/raw/master/binaries/windows/SecKCoin_Miner_V2.exe)
 
 Run the client once, and after it has started, **close it**.  This will create all the files that you need in order for the client to work, but we will need to configure it.  The following directories and files are required (and created on first run) 
 
