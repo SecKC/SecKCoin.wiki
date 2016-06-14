@@ -14,6 +14,7 @@ Here is a quick breakdown of the different types of cryptocurrency wallets:
 * Paper Wallet: You can actually print out a QR code for both a public and private key. This allows you to both spend and receive digital currency using a paper wallet. With this option, you can completely avoid storing digital data about your currency by using a paper wallet.
 
 Now that you know everything about wallets, is your computer:
+
 *[Windows](https://github.com/SecKC/SecKCoin/wiki/Windows_Client) 
 *[Linux](https://github.com/SecKC/SecKCoin/wiki/Linux_Client) 
 *[OSX](https://github.com/SecKC/SecKCoin/wiki/OSX_Client)
