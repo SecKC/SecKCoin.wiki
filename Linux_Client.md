@@ -9,6 +9,17 @@ In order to run the wallet on the Linux platform, you will need to compile it yo
 * cd seckcoin/src
 * make -f makefile.unix USE_UPNP=-
 
+Once compiled, you will have seckcoin-qt, which is your wallet software.
+
+#### After Compile ####
+Run the client once, and after it has started, *close it*.  This will create all the files that you need in order for the client to work, but we will need to configure it.  The following directories and files are required (and created on first run) 
+
+* ~/.seckcoin/
+* ~/.seckcoin/seckcoin.conf
+* ~/.seckcoin/wallet.dat
+
+
+
 #### Neo-Node Info ####
 * addnode=104.154.95.66:1337
 * addnode=107.178.223.6:1337
