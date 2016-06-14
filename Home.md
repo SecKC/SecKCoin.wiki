@@ -6,7 +6,7 @@
 
 In order for you to get the most out of ⏣, you need at least two things:
 
-1 ⏣ Wallet
+1. ⏣ Wallet
 A ⏣ wallet is a secure digital wallet used to store, send, and receive digital currency like SecKCoin (⏣). In order to use SecKCoin cryptocurrency you will need to use a cryptocurrency wallet. At this time, SecKCoin only works with our official wallet, which in most cases will need to be compiled before use. 
 
 Cryptocurrency itself is not actually “stored” in a wallet. Instead, a private key (secure digital code known only to you and your wallet) is stored that shows ownership of a public key (a public digital code connected to a certain amount of currency). So your wallet stores your private and public keys, allows you to send and receive coins, and also acts as a personal ledger of transactions.
@@ -20,7 +20,7 @@ Here is a quick breakdown of the different types of cryptocurrency wallets:
 * Hardware Wallet: Dedicated hardware that is specifically built to hold cryptocurrency and keep it secure. This includes USB devices. These devices can go online to make transactions and get data and then can be taken offline for transportation and security.
 * Paper Wallet: You can actually print out a QR code for both a public and private key. This allows you to both spend and receive digital currency using a paper wallet. With this option, you can completely avoid storing digital data about your currency by using a paper wallet.
 
-2 Mining software (Only needed if you intend to mine ⏣)
+2. Mining software (Only needed if you intend to mine ⏣)
 
 # Choose Your Own Adventure 
 
