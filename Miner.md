@@ -9,7 +9,7 @@ First things first, you need to prepare your wallet for mining. Close the client
 By default, your wallet has been configured NOT to accept RPC connections for security.  The RPC connection opens up your wallet to be controlled by other programs, and we are going to need to configure it so that your miner software is able to get work from your wallet and deposit ⏣SKC.
 
 Edit the seckcoin.conf file and find the following line (should be line 55)
-> # You must set rpcuser and rpcpassword to secure the JSON-RPC api
+># You must set rpcuser and rpcpassword to secure the JSON-RPC api
 
 Remove the # from the beginning of the next two lines, and change the password to something unique and totally secure, so that it looks something like this (but with a different password)
 
