@@ -1,6 +1,13 @@
 ### ⏣SecKCoin (SKC) is a cryptocurrency developed by SecKC.
 ========================
 
+# Choose Your Own Adventure 
+I am a new user who needs a SecKCoin Wallet! [Click Here](wallet)
+
+--- OR ---
+
+I already have a functioning wallet, and I want to learn how to mine ⏣! [Click Here](miner)
+
 ## TL:DR Section
 [Blockchain Explorer](https://seckcha.in/) - Explore the blockchain
 
@@ -14,10 +21,3 @@ In order for you to get the most out of ⏣, you need at least two things:
 
     In traditional fiat money systems, governments simply print more money when they need to. But in SecKCoin, ⏣ isn’t printed at all – it is discovered by mining. The very first thing you need in order to start mining coins is to obtain the mining program that is associated with SecKCoin. SecKCoin uses a mining client, which also works in conjunction with the ⏣ Wallet. Simply download the mining program, install it and you are ready for the next step.
 
-
-# Choose Your Own Adventure 
-I am a new user who needs a SecKCoin Wallet! [Click Here](wallet)
-
---- OR ---
-
-I already have a functioning wallet, and I want to learn how to mine ⏣! [Click Here](miner)
