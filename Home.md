@@ -11,7 +11,7 @@ _--- OR ---_
 ========================
 
 ### TL:DR Section
-[Blockchain Explorer](https://seckcha.in/) - Explore the blockchain
+[seckco.in](https://seckco.in/) - Explore the SecKCoin blockchain
 
 In order for you to get the most out of ⏣, you need at least two things:
 
